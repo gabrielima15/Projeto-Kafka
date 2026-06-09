@@ -24,9 +24,9 @@ public class TelegramService {
             // Passamos a URL base e, em sequência, os valores puros. O Spring injeta e codifica na medida certa.
             restTemplate.getForObject(url, String.class, botToken, chatId, texto);
             
-            System.out.println("📢 [Telegram] Alerta de venda enviado com sucesso!");
+            System.out.println(" [Telegram] Alerta de venda enviado com sucesso!");
         } catch (Exception e) {
-            System.err.println("❌ Falha ao disparar mensagem para o Telegram: " + e.getMessage());
+            System.err.println(" Falha ao disparar mensagem para o Telegram: " + e.getMessage());
         }
     }
 }

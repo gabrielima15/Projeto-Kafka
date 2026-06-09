@@ -60,8 +60,8 @@ services:
     build: ./frontend
     container_name: frontend-app
     ports:
-      - "3001:3001" # Mapeia a porta do container para o seu Windows
+      - "3001:3001" # mapeia a porta do container para o Windows
     depends_on:
-      - kafka # Só liga o front depois que o Kafka estiver de pé
-      - pedido-service # Só liga o front depois que o produtor estiver de pé
-      - notificacao-service # Só liga o front depois que o consumidor estiver de pé
+      - kafka 
+      - pedido-service 
+      - notificacao-service 
