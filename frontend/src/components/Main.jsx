@@ -37,7 +37,6 @@ export default function Main() {
     };
 
     return (
-        // Centraliza vertical e horizontalmente na tela
         <Container className="justify-content-center " id="card-container">
             <Row>
                 <Col>
